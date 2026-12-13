@@ -1,0 +1,180 @@
+# 将此文件存为公开仓库的 .github/workflows/huami.yml
+# 使用 GitHub 自动提供的临时令牌。只提交索引，不托管 IPA 或插件。
+name: Huami LCSign
+on:
+  push:
+    paths:
+      - '.github/workflows/huami.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: huami-source
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - name: Generate source and catalogue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python3 - <<'PYTHON'
+          import hashlib, io, json, os, plistlib, re, time, zipfile
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+
+          user = "huami1314"
+          home = "https://github.com/" + user
+          host = os.getenv("GITHUB_REPOSITORY", "")
+          branch = os.getenv("GITHUB_REF_NAME", "main")
+          url = f"https://raw.githubusercontent.com/{host}/{branch}/source.json" if host else ""
+          icon = "https://avatars.githubusercontent.com/u/99124359?v=4"
+          source = dict(name="huami1314 · IPA 合集（非官方）", identifier="io.github.huami1314.ipa.collection",
+                        website=home, iconURL=icon, sourceicon=icon, apps=[], news=[])
+          if url:
+              source["sourceURL"] = url
+          headers = {"User-Agent":"huami-releases-index","Accept":"application/vnd.github+json"}
+          if os.getenv("GH_TOKEN"):
+              headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+
+          def api(path):
+              for attempt in range(3):
+                  try:
+                      with urlopen(Request("https://api.github.com" + path, headers=headers), timeout=35) as f:
+                          return json.load(f)
+                  except HTTPError as e:
+                      if e.code == 451 and path.startswith("/repos/"):
+                          return None
+                      if e.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                          raise
+                  except (URLError,TimeoutError):
+                      if attempt == 2:
+                          raise
+                  time.sleep(5 * (attempt + 1))
+
+          def metadata(asset):
+              # 只读主应用的 Info.plist，不执行安装包，也不向下载地址发送令牌。
+              link = asset["browser_download_url"]
+              cap = 200 * 1024 * 1024
+              if not link.startswith(home + "/") or not 0 < asset["size"] <= cap:
+                  raise ValueError("unexpected URL or size")
+              with urlopen(link, timeout=90) as f:
+                  data = f.read(asset["size"] + 1)
+              sha = hashlib.sha256(data).hexdigest()
+              if len(data) != asset["size"] or (asset.get("digest") and asset["digest"] != "sha256:" + sha):
+                  raise ValueError("size or digest mismatch")
+              with zipfile.ZipFile(io.BytesIO(data)) as z:
+                  p, = [x for x in z.infolist() if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist", x.filename)]
+                  if p.file_size > 2**20:
+                      raise ValueError("oversize plist")
+                  info = plistlib.loads(z.read(p))
+              return info, sha
+
+          previous = {}
+          if Path("source.json").is_file():
+              for old in json.loads(Path("source.json").read_text(encoding="utf-8"))["apps"]:
+                  previous[old["downloadURL"]] = old
+
+          def add_app(repo, release, a):
+              link = a["browser_download_url"]
+              old = previous.get(link)
+              if old and a.get("digest") and a["digest"] == "sha256:" + old["versions"][0]["sha256"] and a["size"] == old["size"]:
+                  v0 = old["versions"][0]
+                  info = dict(CFBundleDisplayName=old["name"], CFBundleIdentifier=old["bundleIdentifier"],
+                              CFBundleShortVersionString=old["version"], CFBundleVersion=v0.get("buildVersion"),
+                              MinimumOSVersion=v0.get("minOSVersion"))
+                  sha = v0["sha256"]
+              else:
+                  info, sha = metadata(a)
+              bid = info["CFBundleIdentifier"]
+              version = str(info["CFBundleShortVersionString"])
+              details = (release.get("body") or release["html_url"]).strip()[:3000]
+              v = dict(version=version, date=release["published_at"], downloadURL=link, size=a["size"],
+                       sha256=sha, localizedDescription=details)
+              if info.get("MinimumOSVersion"):
+                  v["minOSVersion"] = str(info["MinimumOSVersion"])
+              if info.get("CFBundleVersion"):
+                  v["buildVersion"] = str(info["CFBundleVersion"])
+              if any(app["bundleIdentifier"] == bid for app in source["apps"]):
+                  return "Bundle ID 重复"
+              name = info.get("CFBundleDisplayName") or repo["name"]
+              source["apps"].append(dict(name=name, bundleIdentifier=bid, developerName=user,
+                  localizedDescription=repo.get("description") or repo["html_url"], iconURL=icon,
+                  version=version, versionDate=v["date"], versionDescription=details,
+                  downloadURL=link, size=v["size"], versions=[v]))
+              return "已收录 " + version
+
+          def main():
+              repos = {}
+              page = 1
+              while True:
+                  batch = api(f"/users/{user}/repos?type=owner&per_page=100&page={page}")
+                  for r in batch:
+                      if r["owner"]["id"] == 99124359 and not r["private"]:
+                          repos[r["name"]] = r
+                  if len(batch) < 100:
+                      break
+                  page += 1
+              rows, links = [], []
+              for name, repo in sorted(repos.items(),key=lambda item:item[0].lower()):
+                  root = home + "/" + name
+                  records = None if repo["disabled"] else api(f"/repos/{user}/{name}/releases?per_page=20")
+                  rel = next((r for r in (records or []) if not r["draft"] and not r["prerelease"]), None)
+                  desc = "仓库已停用或受限" if records is None else "未找到正式发布"
+                  kind = "Fork" if repo["fork"] else "自有"
+                  if rel:
+                      assets = [a for a in rel["assets"] if a["state"] == "uploaded"]
+                      types = sorted({Path(a["name"]).suffix[1:].lower() for a in assets} & {"ipa","tipa","deb","dylib"})
+                      desc = " / ".join(types) or "其他发布"
+                      if types:
+                          links.append(root + "/releases")
+                      ipas = [a for a in assets if a["name"].lower().endswith(".ipa")]
+                      if ipas:
+                          tag = rel["tag_name"].lstrip("vV")
+                          ipas.sort(key=lambda a:(tag in a["name"],"unsigned" in a["name"].lower(),a["updated_at"]),reverse=True)
+                          if ipas[0]["size"] > 200 * 1024 * 1024:
+                              desc += " · 超过 200 MiB，请手动查看"
+                          else:
+                              desc += " · " + add_app(repo,rel,ipas[0])
+                      desc = f"[{desc}]({root}/releases)"
+                  rows.append((0 if "已收录" in desc else 1 if root + "/releases" in links else 2,
+                               f"| [{name}]({root}) | {kind} | {desc} |"))
+              if not source["apps"]:
+                  raise RuntimeError("未取得 IPA，保留上次结果")
+              text = (f"# huami1314 的 {len(rows)} 个公开仓库\n\n"
+                      f"共 {len(source['apps'])} 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。\n\n")
+              if url:
+                  text += f"复制到 LCSign 软件源\n\n`{url}`\n\n"
+              text += ("只列各仓库最近的正式版附件。每个项目优先选与标签同版的未签名 IPA。"
+                       "TIPA、DEB 和 dylib 仅列在清单里。包名和版本来自安装包，不代表已通过安全或设备兼容性测试。\n\n"
+                       "| 项目 | 类型 | 发布附件及收录情况 |\n|---|---|---|\n")
+              text += "\n".join(s for _,s in sorted(rows,key=lambda row:row[0])) + "\n"
+              Path("projects.md").write_text(text,encoding="utf-8")
+              Path("releases.txt").write_text("\n".join(links)+"\n",encoding="utf-8")
+              Path("source.json").write_text(json.dumps(source,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+              if os.getenv("GITHUB_STEP_SUMMARY"):
+                  with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
+                      f.write(text.split("| 项目")[0])
+              print(len(rows),len(links),len(source["apps"]))
+
+          if __name__ == "__main__":
+              main()
+          PYTHON
+      - name: Save changed files
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- source.json projects.md releases.txt
+          if ! git diff --cached --quiet; then
+            git commit -m '刷新 huami1314 发布清单与 LCSign 源'
+            git push
+          fi
