@@ -1,0 +1,131 @@
+{
+  "name": "huami1314 · IPA 合集（非官方）",
+  "identifier": "io.github.huami1314.ipa.collection",
+  "website": "https://github.com/huami1314",
+  "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+  "sourceicon": "https://avatars.githubusercontent.com/u/99124359?v=4",
+  "apps": [
+    {
+      "name": "DarkSpeed",
+      "bundleIdentifier": "com.huami.darkspeed",
+      "developerName": "huami1314",
+      "localizedDescription": "https://github.com/huami1314/DarkSpeed",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "version": "1.0",
+      "versionDate": "2026-08-08T10:01:04Z",
+      "versionDescription": "TrollSpeed for DarkSword\r\n**DarkSpeed 支持 DarkSword 所支持的全部设备。由于 MTE，DarkSpeed 无法在 M5、A19 和 A19 Pro 设备上工作。**\r\n\r\n### 使用提醒\r\n\r\n- IPA 需要签名后安装。\r\n- CH/A 设备首次弹出提示时，请允许网络权限。\r\n- DarkSpeed HUD 启动成功后，请勿关闭或强制结束 DarkSpeed。\r\n\r\n### 已知问题\r\n\r\n- iOS 18.7 与 18.7.1 在部分设备上可能仍有兼容性问题。\r\n\r\n感谢 Lara 提供 RemoteCall 参考，以及 i_82 / Lessica 的 TrollSpeed 项目。\r\n\r\n---\r\n\r\n**DarkSpeed supports all devices supported by DarkSword. It will not work on M5, A19, or A19 Pro devices due to MTE.**\r\n\r\n### Notes\r\n\r\n- The IPA must be signed before installation.\r\n- On CH/A devices, allow network access when prompted for the first time.\r\n- After the DarkSpeed HUD starts successfully, do not close or force-quit DarkSpeed.\r\n\r\n### Known Issues\r\n\r\n- iOS 18.7 and 18.7.1 may still have compatibility issues on some devices.\r\n\r\nThanks to Lara for the RemoteCall reference and to i_82 / Lessica for the TrollSpeed project.",
+      "downloadURL": "https://github.com/huami1314/DarkSpeed/releases/download/v1.0-1/DarkSpeed_1.0-1.ipa",
+      "size": 951557,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-08-08T10:01:04Z",
+          "downloadURL": "https://github.com/huami1314/DarkSpeed/releases/download/v1.0-1/DarkSpeed_1.0-1.ipa",
+          "size": 951557,
+          "sha256": "0322ecdad21a5fcbf260a79a9ce33faca55f51b21fa7b6802576d227f0d3a1f5",
+          "localizedDescription": "TrollSpeed for DarkSword\r\n**DarkSpeed 支持 DarkSword 所支持的全部设备。由于 MTE，DarkSpeed 无法在 M5、A19 和 A19 Pro 设备上工作。**\r\n\r\n### 使用提醒\r\n\r\n- IPA 需要签名后安装。\r\n- CH/A 设备首次弹出提示时，请允许网络权限。\r\n- DarkSpeed HUD 启动成功后，请勿关闭或强制结束 DarkSpeed。\r\n\r\n### 已知问题\r\n\r\n- iOS 18.7 与 18.7.1 在部分设备上可能仍有兼容性问题。\r\n\r\n感谢 Lara 提供 RemoteCall 参考，以及 i_82 / Lessica 的 TrollSpeed 项目。\r\n\r\n---\r\n\r\n**DarkSpeed supports all devices supported by DarkSword. It will not work on M5, A19, or A19 Pro devices due to MTE.**\r\n\r\n### Notes\r\n\r\n- The IPA must be signed before installation.\r\n- On CH/A devices, allow network access when prompted for the first time.\r\n- After the DarkSpeed HUD starts successfully, do not close or force-quit DarkSpeed.\r\n\r\n### Known Issues\r\n\r\n- iOS 18.7 and 18.7.1 may still have compatibility issues on some devices.\r\n\r\nThanks to Lara for the RemoteCall reference and to i_82 / Lessica for the TrollSpeed project.",
+          "minOSVersion": "16.0",
+          "buildVersion": "1"
+        }
+      ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "version": "0.1.8",
+      "versionDate": "2026-12-12T18:50:49Z",
+      "versionDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.8_unsigned.ipa",
+      "size": 855458,
+      "versions": [
+        {
+          "version": "0.1.8",
+          "date": "2026-12-12T18:50:49Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.8_unsigned.ipa",
+          "size": 855458,
+          "sha256": "b4bf98999cdb0110232cb706bddc26cf079ccded4d6a78cbb1afb81f0590a900",
+          "localizedDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。",
+          "minOSVersion": "16.0",
+          "buildVersion": "1"
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "version": "1.1.1",
+      "versionDate": "2026-11-13T16:46:05Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794,
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-13T16:46:05Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.",
+          "minOSVersion": "26.0",
+          "buildVersion": "11140102"
+        }
+      ]
+    },
+    {
+      "name": "Orca iOS",
+      "bundleIdentifier": "com.thm.orcaios",
+      "developerName": "huami1314",
+      "localizedDescription": "Community-maintained iPhone client for Orca",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "version": "0.1.10",
+      "versionDate": "2026-12-08T17:12:32Z",
+      "versionDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
+      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+      "size": 15354937,
+      "versions": [
+        {
+          "version": "0.1.10",
+          "date": "2026-12-08T17:12:32Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+          "size": 15354937,
+          "sha256": "87219a03f3fccacebdcbbe7e331421c6cec58e696637446c3061a284655044b4",
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
+          "minOSVersion": "26.0",
+          "buildVersion": "11"
+        }
+      ]
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "version": "2.0.3",
+      "versionDate": "2026-12-12T08:55:43Z",
+      "versionDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+      "size": 1138249,
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
+          "sha256": "46a726a023b31ea41ab761ba13cc3b08fc6b6e9166f50505464fd16e60dbc2d5",
+          "localizedDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+          "minOSVersion": "16.0",
+          "buildVersion": "12121654"
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "sourceURL": "https://raw.githubusercontent.com/holyean/Huami-Repo/main/source.json"
+}
