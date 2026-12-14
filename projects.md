@@ -11,7 +11,7 @@
 | 项目 | 类型 | 发布附件及收录情况 |
 |---|---|---|
 | [DarkSpeed](https://github.com/huami1314/DarkSpeed) | 自有 | [ipa · 已收录 1.0](https://github.com/huami1314/DarkSpeed/releases) |
-| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa · 已收录 0.1.10](https://github.com/huami1314/Facet/releases) |
+| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.2.3](https://github.com/huami1314/Facet/releases) |
 | [GestaltX](https://github.com/huami1314/GestaltX) | 自有 | [ipa · 已收录 1.1.1](https://github.com/huami1314/GestaltX/releases) |
 | [orca-ios](https://github.com/huami1314/orca-ios) | 自有 | [ipa · 已收录 0.1.10](https://github.com/huami1314/orca-ios/releases) |
 | [WCLab](https://github.com/huami1314/WCLab) | 自有 | [ipa / tipa · 已收录 2.0.3](https://github.com/huami1314/WCLab/releases) |
