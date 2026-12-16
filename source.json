@@ -11,21 +11,21 @@
       "developerName": "huami1314",
       "localizedDescription": "手机端电池底层遥测体检，纯只读分析系统日志",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
-      "version": "1.0",
-      "versionDate": "2026-12-16T08:34:03Z",
-      "versionDescription": "BattLab v0.1.1",
-      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.1/BattLab_0.1.1.ipa",
-      "size": 268676,
+      "version": "0.1.2",
+      "versionDate": "2026-12-16T08:41:41Z",
+      "versionDescription": "BattLab v0.1.2",
+      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+      "size": 269082,
       "versions": [
         {
-          "version": "1.0",
-          "date": "2026-12-16T08:34:03Z",
-          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.1/BattLab_0.1.1.ipa",
-          "size": 268676,
-          "sha256": "bd3b7ffa7d7aa2ff28ad96d7310633cc7db77f8bf49b6bac8fc966e7b27ed37f",
-          "localizedDescription": "BattLab v0.1.1",
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:41Z",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "sha256": "cddee2876d40a5f727d708b9cd42a0e19362e26cd66160d4dbcab312c01cca4c",
+          "localizedDescription": "BattLab v0.1.2",
           "minOSVersion": "16.0",
-          "buildVersion": "1"
+          "buildVersion": "3"
         }
       ]
     },
@@ -59,19 +59,19 @@
       "developerName": "huami1314",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
-      "version": "0.2.4",
-      "versionDate": "2026-12-16T08:26:25Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.4/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **Built-in Activation Helper (Generate & Copy Sandbox Token)**: Facet can now grant and issue transferable read-write sandbox-extension tokens (`Containers/Data/Application`, `Media`, `Library`) directly from **About → Sandbox Token (blobswap)** and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\n### Improved\n\n- Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore / AltStore / LiveContainer / a wildcard certificate.\n- Fixed `isUnsandboxed` detection so importing a `/private/var/mobile/Media` sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-      "size": 1620319,
+      "version": "0.2.5",
+      "versionDate": "2026-12-16T08:44:08Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "size": 1621341,
       "versions": [
         {
-          "version": "0.2.4",
-          "date": "2026-12-16T08:26:25Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "size": 1620319,
-          "sha256": "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.4/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **Built-in Activation Helper (Generate & Copy Sandbox Token)**: Facet can now grant and issue transferable read-write sandbox-extension tokens (`Containers/Data/Application`, `Media`, `Library`) directly from **About → Sandbox Token (blobswap)** and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\n### Improved\n\n- Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore / AltStore / LiveContainer / a wildcard certificate.\n- Fixed `isUnsandboxed` detection so importing a `/private/var/mobile/Media` sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
+          "sha256": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
           "minOSVersion": "16.0",
           "buildVersion": "1"
         }
@@ -131,21 +131,21 @@
       "developerName": "huami1314",
       "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
-      "version": "2.0.4",
-      "versionDate": "2026-12-16T08:33:55Z",
-      "versionDescription": "- 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n- 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
-      "size": 1152477,
+      "version": "2.0.5",
+      "versionDate": "2026-12-16T08:43:18Z",
+      "versionDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "size": 1152643,
       "versions": [
         {
-          "version": "2.0.4",
-          "date": "2026-12-16T08:33:55Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
-          "size": 1152477,
-          "sha256": "12fe08697985e5edf7ca491db641216946dac35a585560e89ab84fd399ecd0bf",
-          "localizedDescription": "- 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n- 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）",
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:18Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643,
+          "sha256": "ae1d382f9bdc17d9e963eceb92f25a81b8b1e06cac899828ff07e2ae27fe8c4d",
+          "localizedDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
           "minOSVersion": "16.0",
-          "buildVersion": "12161632"
+          "buildVersion": "12161641"
         }
       ]
     }
