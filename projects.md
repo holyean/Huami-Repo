@@ -1,6 +1,6 @@
 # huami1314 的 100 个公开仓库
 
-共 5 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
+共 6 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
 
 复制到 LCSign 软件源
 
@@ -10,11 +10,12 @@
 
 | 项目 | 类型 | 发布附件及收录情况 |
 |---|---|---|
+| [BattLab](https://github.com/huami1314/BattLab) | 自有 | [ipa · 已收录 1.0](https://github.com/huami1314/BattLab/releases) |
 | [DarkSpeed](https://github.com/huami1314/DarkSpeed) | 自有 | [ipa · 已收录 1.0](https://github.com/huami1314/DarkSpeed/releases) |
-| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.2.3](https://github.com/huami1314/Facet/releases) |
+| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.2.4](https://github.com/huami1314/Facet/releases) |
 | [GestaltX](https://github.com/huami1314/GestaltX) | 自有 | [ipa · 已收录 1.1.1](https://github.com/huami1314/GestaltX/releases) |
 | [orca-ios](https://github.com/huami1314/orca-ios) | 自有 | [ipa · 已收录 0.1.10](https://github.com/huami1314/orca-ios/releases) |
-| [WCLab](https://github.com/huami1314/WCLab) | 自有 | [ipa / tipa · 已收录 2.0.3](https://github.com/huami1314/WCLab/releases) |
+| [WCLab](https://github.com/huami1314/WCLab) | 自有 | [ipa / tipa · 已收录 2.0.4](https://github.com/huami1314/WCLab/releases) |
 | [ActionGesture](https://github.com/huami1314/ActionGesture) | 自有 | [deb](https://github.com/huami1314/ActionGesture/releases) |
 | [DYEnablePanelModernStyle](https://github.com/huami1314/DYEnablePanelModernStyle) | 自有 | [deb](https://github.com/huami1314/DYEnablePanelModernStyle/releases) |
 | [DYYY](https://github.com/huami1314/DYYY) | 自有 | [deb](https://github.com/huami1314/DYYY/releases) |
@@ -36,7 +37,6 @@
 | [appstoretroller](https://github.com/huami1314/appstoretroller) | Fork | 未找到正式发布 |
 | [ATV-Bilibili-demo](https://github.com/huami1314/ATV-Bilibili-demo) | Fork | 未找到正式发布 |
 | [AwemeSpeedX](https://github.com/huami1314/AwemeSpeedX) | Fork | 未找到正式发布 |
-| [BattLab](https://github.com/huami1314/BattLab) | 自有 | 未找到正式发布 |
 | [BiliNoAd](https://github.com/huami1314/BiliNoAd) | 自有 | 未找到正式发布 |
 | [billd-desk](https://github.com/huami1314/billd-desk) | Fork | 未找到正式发布 |
 | [class-dump-bin](https://github.com/huami1314/class-dump-bin) | Fork | 未找到正式发布 |

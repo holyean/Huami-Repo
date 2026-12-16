@@ -1,4 +1,5 @@
 https://github.com/huami1314/ActionGesture/releases
+https://github.com/huami1314/BattLab/releases
 https://github.com/huami1314/DarkSpeed/releases
 https://github.com/huami1314/DYEnablePanelModernStyle/releases
 https://github.com/huami1314/DYYY/releases
