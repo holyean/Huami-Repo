@@ -17,5 +17,6 @@ https://github.com/huami1314/WCEnableDictation/releases
 https://github.com/huami1314/WCEnableUndoDel/releases
 https://github.com/huami1314/WCEnableUnreadView/releases
 https://github.com/huami1314/WCFix27LoginQR/releases
+https://github.com/huami1314/WCFixGlassInputIcon/releases
 https://github.com/huami1314/WCLab/releases
 https://github.com/huami1314/XHSNative/releases

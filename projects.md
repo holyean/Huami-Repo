@@ -1,4 +1,4 @@
-# huami1314 的 100 个公开仓库
+# huami1314 的 101 个公开仓库
 
 共 6 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
 
@@ -30,6 +30,7 @@
 | [WCEnableUndoDel](https://github.com/huami1314/WCEnableUndoDel) | 自有 | [deb](https://github.com/huami1314/WCEnableUndoDel/releases) |
 | [WCEnableUnreadView](https://github.com/huami1314/WCEnableUnreadView) | 自有 | [deb / dylib](https://github.com/huami1314/WCEnableUnreadView/releases) |
 | [WCFix27LoginQR](https://github.com/huami1314/WCFix27LoginQR) | 自有 | [deb / dylib](https://github.com/huami1314/WCFix27LoginQR/releases) |
+| [WCFixGlassInputIcon](https://github.com/huami1314/WCFixGlassInputIcon) | 自有 | [deb / dylib](https://github.com/huami1314/WCFixGlassInputIcon/releases) |
 | [XHSNative](https://github.com/huami1314/XHSNative) | 自有 | [deb / dylib](https://github.com/huami1314/XHSNative/releases) |
 | [Adobe-Downloader](https://github.com/huami1314/Adobe-Downloader) | Fork | 未找到正式发布 |
 | [AnimationSpeed](https://github.com/huami1314/AnimationSpeed) | Fork | 未找到正式发布 |
