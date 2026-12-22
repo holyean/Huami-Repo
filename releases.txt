@@ -7,6 +7,7 @@ https://github.com/huami1314/Facet/releases
 https://github.com/huami1314/FileImportFix/releases
 https://github.com/huami1314/GestaltX/releases
 https://github.com/huami1314/LoadControllerRes/releases
+https://github.com/huami1314/mloc/releases
 https://github.com/huami1314/orca-ios/releases
 https://github.com/huami1314/SuperIcons/releases
 https://github.com/huami1314/TiebaNative/releases

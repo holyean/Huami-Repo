@@ -83,21 +83,45 @@
       "developerName": "huami1314",
       "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
-      "version": "1.2.0",
-      "versionDate": "2026-12-22T13:32:33Z",
-      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-      "size": 7135513,
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2026-12-22T13:32:33Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-          "size": 7135513,
-          "sha256": "0ead1786464229a8e629a16d4eec7cbb606a9b5b111f4017a277cbdcbdcf1863",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
           "minOSVersion": "26.0",
-          "buildVersion": "12222100"
+          "buildVersion": "12230121"
+        }
+      ]
+    },
+    {
+      "name": "MLoc",
+      "bundleIdentifier": "com.huami.mloc",
+      "developerName": "huami1314",
+      "localizedDescription": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "version": "1.4",
+      "versionDate": "2026-12-22T22:00:34Z",
+      "versionDescription": "基于 **CVE-2026-114015** 的 gs-loc MITM 下发本机定位：`locationd` 读到的 `isSimulatedBySoftware` 与 `isProducedByAccessory` **都是 `false`**，不会被判定为模拟定位。\n\n**支持版本**：iOS / iPadOS **26.0 – 27.3**\n**27.3.1 已修复**该漏洞，升级后不可用（18.7.13 / 17.7.12 之后同理）。iOS 26.x 没有单独修复版本，整条均未修复。\n\n上游项目：[wloc-ios](https://github.com/ios151/wloc-ios-source)\n\n> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。",
+      "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+      "size": 4095886,
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-22T22:00:34Z",
+          "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+          "size": 4095886,
+          "sha256": "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562",
+          "localizedDescription": "基于 **CVE-2026-114015** 的 gs-loc MITM 下发本机定位：`locationd` 读到的 `isSimulatedBySoftware` 与 `isProducedByAccessory` **都是 `false`**，不会被判定为模拟定位。\n\n**支持版本**：iOS / iPadOS **26.0 – 27.3**\n**27.3.1 已修复**该漏洞，升级后不可用（18.7.13 / 17.7.12 之后同理）。iOS 26.x 没有单独修复版本，整条均未修复。\n\n上游项目：[wloc-ios](https://github.com/ios151/wloc-ios-source)\n\n> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。",
+          "minOSVersion": "26.0",
+          "buildVersion": "43"
         }
       ]
     },

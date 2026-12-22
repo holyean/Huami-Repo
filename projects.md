@@ -1,6 +1,6 @@
-# huami1314 的 102 个公开仓库
+# huami1314 的 104 个公开仓库
 
-共 6 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
+共 7 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
 
 复制到 LCSign 软件源
 
@@ -13,7 +13,8 @@
 | [BattLab](https://github.com/huami1314/BattLab) | 自有 | [ipa · 已收录 0.1.2](https://github.com/huami1314/BattLab/releases) |
 | [DarkSpeed](https://github.com/huami1314/DarkSpeed) | 自有 | [ipa · 已收录 1.0](https://github.com/huami1314/DarkSpeed/releases) |
 | [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.2.6](https://github.com/huami1314/Facet/releases) |
-| [GestaltX](https://github.com/huami1314/GestaltX) | 自有 | [ipa · 已收录 1.2.0](https://github.com/huami1314/GestaltX/releases) |
+| [GestaltX](https://github.com/huami1314/GestaltX) | 自有 | [ipa · 已收录 1.2.4](https://github.com/huami1314/GestaltX/releases) |
+| [mloc](https://github.com/huami1314/mloc) | 自有 | [ipa · 已收录 1.4](https://github.com/huami1314/mloc/releases) |
 | [orca-ios](https://github.com/huami1314/orca-ios) | 自有 | [ipa · 已收录 0.1.10](https://github.com/huami1314/orca-ios/releases) |
 | [WCLab](https://github.com/huami1314/WCLab) | 自有 | [ipa / tipa · 已收录 2.0.5](https://github.com/huami1314/WCLab/releases) |
 | [ActionGesture](https://github.com/huami1314/ActionGesture) | 自有 | [deb](https://github.com/huami1314/ActionGesture/releases) |
@@ -43,6 +44,7 @@
 | [class-dump-bin](https://github.com/huami1314/class-dump-bin) | Fork | 未找到正式发布 |
 | [Cr4shed](https://github.com/huami1314/Cr4shed) | Fork | 未找到正式发布 |
 | [cuktech-ap01-firmware-tools](https://github.com/huami1314/cuktech-ap01-firmware-tools) | Fork | 未找到正式发布 |
+| [cve-2026-114015](https://github.com/huami1314/cve-2026-114015) | Fork | 未找到正式发布 |
 | [darksword-kexploit](https://github.com/huami1314/darksword-kexploit) | Fork | 未找到正式发布 |
 | [Deobfuscator](https://github.com/huami1314/Deobfuscator) | Fork | 未找到正式发布 |
 | [devrepo](https://github.com/huami1314/devrepo) | 自有 | 未找到正式发布 |
