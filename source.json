@@ -57,7 +57,7 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "version": "0.2.6",
       "versionDate": "2026-12-20T17:15:54Z",
