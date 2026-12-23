@@ -1,4 +1,4 @@
-# huami1314 的 104 个公开仓库
+# huami1314 的 105 个公开仓库
 
 共 7 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
 
@@ -33,6 +33,7 @@
 | [WCFix27LoginQR](https://github.com/huami1314/WCFix27LoginQR) | 自有 | [deb / dylib](https://github.com/huami1314/WCFix27LoginQR/releases) |
 | [WCFixGlassInputIcon](https://github.com/huami1314/WCFixGlassInputIcon) | 自有 | [deb / dylib](https://github.com/huami1314/WCFixGlassInputIcon/releases) |
 | [XHSNative](https://github.com/huami1314/XHSNative) | 自有 | [deb / dylib](https://github.com/huami1314/XHSNative/releases) |
+| [.github](https://github.com/huami1314/.github) | 自有 | 未找到正式发布 |
 | [Adobe-Downloader](https://github.com/huami1314/Adobe-Downloader) | Fork | 未找到正式发布 |
 | [AnimationSpeed](https://github.com/huami1314/AnimationSpeed) | Fork | 未找到正式发布 |
 | [apps.apple.com](https://github.com/huami1314/apps.apple.com) | Fork | 仓库已停用或受限 |
