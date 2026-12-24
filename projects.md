@@ -1,4 +1,4 @@
-# huami1314 的 105 个公开仓库
+# huami1314 的 106 个公开仓库
 
 共 7 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
 
@@ -50,6 +50,7 @@
 | [Deobfuscator](https://github.com/huami1314/Deobfuscator) | Fork | 未找到正式发布 |
 | [devrepo](https://github.com/huami1314/devrepo) | 自有 | 未找到正式发布 |
 | [DKWechatHelper](https://github.com/huami1314/DKWechatHelper) | Fork | 未找到正式发布 |
+| [DouDuo](https://github.com/huami1314/DouDuo) | Fork | 未找到正式发布 |
 | [EnsWilde](https://github.com/huami1314/EnsWilde) | Fork | 未找到正式发布 |
 | [ExamCountdown](https://github.com/huami1314/ExamCountdown) | 自有 | 未找到正式发布 |
 | [FilzaJailedDS](https://github.com/huami1314/FilzaJailedDS) | Fork | 未找到正式发布 |
