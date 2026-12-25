@@ -15,7 +15,7 @@
 | [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.2.6](https://github.com/huami1314/Facet/releases) |
 | [GestaltX](https://github.com/huami1314/GestaltX) | 自有 | [ipa · 已收录 1.2.4](https://github.com/huami1314/GestaltX/releases) |
 | [mloc](https://github.com/huami1314/mloc) | 自有 | [ipa · 已收录 1.4](https://github.com/huami1314/mloc/releases) |
-| [orca-ios](https://github.com/huami1314/orca-ios) | 自有 | [ipa · 已收录 0.1.10](https://github.com/huami1314/orca-ios/releases) |
+| [orca-ios](https://github.com/huami1314/orca-ios) | 自有 | [ipa · 已收录 0.2.0](https://github.com/huami1314/orca-ios/releases) |
 | [WCLab](https://github.com/huami1314/WCLab) | 自有 | [ipa / tipa · 已收录 2.0.5](https://github.com/huami1314/WCLab/releases) |
 | [ActionGesture](https://github.com/huami1314/ActionGesture) | 自有 | [deb](https://github.com/huami1314/ActionGesture/releases) |
 | [DYEnablePanelModernStyle](https://github.com/huami1314/DYEnablePanelModernStyle) | 自有 | [deb](https://github.com/huami1314/DYEnablePanelModernStyle/releases) |
