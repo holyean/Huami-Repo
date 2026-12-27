@@ -1,6 +1,6 @@
-# huami1314 的 106 个公开仓库
+# huami1314 的 107 个公开仓库
 
-共 7 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
+共 8 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
 
 复制到 LCSign 软件源
 
@@ -10,6 +10,7 @@
 
 | 项目 | 类型 | 发布附件及收录情况 |
 |---|---|---|
+| [Awe](https://github.com/huami1314/Awe) | 自有 | [ipa · 已收录 1.1.0](https://github.com/huami1314/Awe/releases) |
 | [BattLab](https://github.com/huami1314/BattLab) | 自有 | [ipa · 已收录 0.1.2](https://github.com/huami1314/BattLab/releases) |
 | [DarkSpeed](https://github.com/huami1314/DarkSpeed) | 自有 | [ipa · 已收录 1.0](https://github.com/huami1314/DarkSpeed/releases) |
 | [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.2.6](https://github.com/huami1314/Facet/releases) |
