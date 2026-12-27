@@ -1,0 +1,26 @@
+name: WCLab Preview IPA
+on:
+  push:
+    branches: [wclab-ui-preview-81]
+    paths:
+      - 'PreviewApp/**'
+      - '.github/workflows/wclab-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build and validate iPhone SwiftUI preview
+        run: bash PreviewApp/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WCLabPreview-iPhone
+          path: WCLabPreview.ipa
+          if-no-files-found: error
+          retention-days: 7
