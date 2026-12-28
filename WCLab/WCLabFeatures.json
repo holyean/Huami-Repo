@@ -1636,42 +1636,6 @@
       ]
     },
     {
-      "id": "clicfg_album_send_defer_image_compress",
-      "title": "相册发送时延后压缩图片",
-      "category": "wx81_album",
-      "desc": "开启写入 1。按需开启。",
-      "keys": [
-        {
-          "key": "clicfg_album_send_defer_image_compress",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_album_send_defer_select_fetch",
-      "title": "相册发送时延后读取所选素材",
-      "category": "wx81_album",
-      "desc": "开启写入 1。按需开启。",
-      "keys": [
-        {
-          "key": "clicfg_album_send_defer_select_fetch",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_album_send_defer_video_fetch",
-      "title": "相册发送时延后读取视频",
-      "category": "wx81_album",
-      "desc": "开启写入 1。按需开启。",
-      "keys": [
-        {
-          "key": "clicfg_album_send_defer_video_fetch",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_album_send_instant_dismiss",
       "title": "从相册发送后立即关闭选择面板",
       "category": "wx81_album",
@@ -1691,18 +1655,6 @@
       "keys": [
         {
           "key": "clicfg_album_send_precompute_masked_thumb",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_album_send_suspend_upload_while_inserting",
-      "title": "插入相册消息时暂停上传",
-      "category": "wx81_album",
-      "desc": "开启写入 1。按需开启。",
-      "keys": [
-        {
-          "key": "clicfg_album_send_suspend_upload_while_inserting",
           "value": "1"
         }
       ]
@@ -3940,18 +3892,6 @@
       ]
     },
     {
-      "id": "clicfg_roam_backup_enable_background_task",
-      "title": "漫游备份支持后台任务",
-      "category": "wx81_backup",
-      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。 〔8.0.81 新见〕",
-      "keys": [
-        {
-          "key": "clicfg_roam_backup_enable_background_task",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_msg_revokewhensending_close",
       "title": "允许撤回发送中的消息",
       "category": "wx81_messages",
@@ -4948,30 +4888,6 @@
       ]
     },
     {
-      "id": "EnableSnsImageDownload",
-      "title": "允许朋友圈缩略图批量下载",
-      "category": "wx81_mom",
-      "desc": "开启写入 1。需配合「朋友圈缩略图分组下载」并支持流式图片。",
-      "keys": [
-        {
-          "key": "EnableSnsImageDownload",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "SnsGroupImageDownloadSwitch",
-      "title": "朋友圈缩略图分组下载",
-      "category": "wx81_mom",
-      "desc": "开启写入 1。需配合「允许朋友圈缩略图批量下载」并支持流式图片。",
-      "keys": [
-        {
-          "key": "SnsGroupImageDownloadSwitch",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "FinderTimelineEntry",
       "title": "视频号动态入口",
       "category": "wx81_video",
@@ -5291,18 +5207,6 @@
       "keys": [
         {
           "key": "FinderThumbUseLowCompressMethod",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "FinderPrefetchStreamSwitchNew",
-      "title": "视频号提前加载内容流",
-      "category": "wx81_video",
-      "desc": "开启写入 1。按需开启。",
-      "keys": [
-        {
-          "key": "FinderPrefetchStreamSwitchNew",
           "value": "1"
         }
       ]
@@ -5704,18 +5608,6 @@
       ]
     },
     {
-      "id": "clicfg_finder_live_pivot_next_frame_preload_enable",
-      "title": "视频号：直播切换时预加载下一帧",
-      "category": "wx81_new_live",
-      "desc": "开启写入 1。预加载可能增加流量消耗。仅确认布尔读取，实际效果待验证。",
-      "keys": [
-        {
-          "key": "clicfg_finder_live_pivot_next_frame_preload_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_finder_live_shopshelf_list_preload_enable",
       "title": "视频号：直播商品货架列表预加载",
       "category": "wx81_new_live",
@@ -5867,18 +5759,6 @@
       "keys": [
         {
           "key": "clicfg_scan_ai_code_recognize_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_scan_ai_early_cdn",
-      "title": "扫一扫：AI 图片提前上传至 CDN",
-      "category": "wx81_new_scan",
-      "desc": "开启写入 1。可能在识别前上传图片，建议保持原状。仅确认布尔读取，实际效果待验证。",
-      "keys": [
-        {
-          "key": "clicfg_scan_ai_early_cdn",
           "value": "1"
         }
       ]
@@ -6131,30 +6011,6 @@
       "keys": [
         {
           "key": "clicfg_finder_live_client_status_report_conn_record_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ios_chat_input_box_info_report",
-      "title": "聊天输入框信息统计",
-      "category": "wx81_new_tech",
-      "desc": "开启写入 1。涉及聊天输入框统计，建议保持原状。仅确认布尔读取，实际效果待验证。",
-      "keys": [
-        {
-          "key": "clicfg_ios_chat_input_box_info_report",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ios_filter_same_wifi_reach_bounce",
-      "title": "过滤同一无线网络的重复通知",
-      "category": "wx81_new_tech",
-      "desc": "开启写入 1。涉及网络变化通知，建议保持原状。仅确认布尔读取，实际效果待验证。",
-      "keys": [
-        {
-          "key": "clicfg_ios_filter_same_wifi_reach_bounce",
           "value": "1"
         }
       ]
