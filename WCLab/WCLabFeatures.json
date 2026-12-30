@@ -6,6 +6,11 @@
       "symbol": "house"
     },
     {
+      "id": "wx81_fonts",
+      "title": "字体与排版",
+      "symbol": "textformat"
+    },
+    {
       "id": "wx81_msg",
       "title": "聊天与转发",
       "symbol": "bubble.left.and.bubble.right"
@@ -363,6 +368,66 @@
       "keys": [
         {
           "key": "clicfg_is_support_lanscape_mode_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ban_biz_mp_page_show_new_font",
+      "title": "公众号文章停用新版字体",
+      "category": "wx81_fonts",
+      "desc": "开启写入 1，表示停用。建议单独测试文章菜单和正文变化，未确认会替换正文字体。",
+      "keys": [
+        {
+          "key": "clicfg_ban_biz_mp_page_show_new_font",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_biz_mp_page_use_global_font",
+      "title": "公众号文章全局字体设置按钮",
+      "category": "wx81_fonts",
+      "desc": "影响文章页是否显示新版字体设置入口。未确认可让普通网页跟随系统字体。",
+      "keys": [
+        {
+          "key": "clicfg_biz_mp_page_use_global_font",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_content_column_title_use_special_font",
+      "title": "视频号专栏标题使用特殊字体",
+      "category": "wx81_fonts",
+      "desc": "适用于视频号内容专栏的标题，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_content_column_title_use_special_font",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_reddot_dsl_font_consistent_line_break",
+      "title": "视频号红点提示文字换行",
+      "category": "wx81_fonts",
+      "desc": "〔8.0.81 新见〕按字体调整红点提示文字的换行方式，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_reddot_dsl_font_consistent_line_break",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_skyline_use_coretext",
+      "title": "小程序使用系统文字排版",
+      "category": "wx81_fonts",
+      "desc": "仅涉及使用 Skyline 的小程序。通过 Core Text 排版，未确认会改变字体。",
+      "keys": [
+        {
+          "key": "clicfg_skyline_use_coretext",
           "value": "1"
         }
       ]
@@ -4425,18 +4490,6 @@
       "keys": [
         {
           "key": "clicfg_biz_mp_page_comment_voice_input_enable_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_biz_mp_page_use_global_font",
-      "title": "公众号：文章页全局字体设置按钮",
-      "category": "wx81_article",
-      "desc": "效果待验证。",
-      "keys": [
-        {
-          "key": "clicfg_biz_mp_page_use_global_font",
           "value": "1"
         }
       ]
