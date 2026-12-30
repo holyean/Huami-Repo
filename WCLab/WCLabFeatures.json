@@ -8,7 +8,34 @@
     {
       "id": "wx81_fonts",
       "title": "字体与排版",
-      "symbol": "textformat"
+      "symbol": "textformat",
+      "referenceKeys": [
+        {
+          "key": "clicfg_webview_ipad_disable_fontfix",
+          "title": "iPad 停用新版网页字体方案",
+          "note": "整数含义待核"
+        },
+        {
+          "key": "clicfg_ios_wxcommfont_paths",
+          "title": "微信通用字体路径",
+          "note": "路径字符串格式待核"
+        },
+        {
+          "key": "clicfg_lv_mixed_feed_card_desc_font_size",
+          "title": "长视频混排卡片描述字号",
+          "note": "字号单位及范围待核"
+        },
+        {
+          "key": "clicfg_mmtext_enable_fast_pingfang_v6",
+          "title": "苹方字体快速排版",
+          "note": "只确认名称"
+        },
+        {
+          "key": "clicfg_flutter_font_warm_up",
+          "title": "Flutter 字体预热",
+          "note": "只确认名称"
+        }
+      ]
     },
     {
       "id": "wx81_msg",
@@ -376,7 +403,7 @@
       "id": "clicfg_ban_biz_mp_page_show_new_font",
       "title": "公众号文章停用新版字体",
       "category": "wx81_fonts",
-      "desc": "开启写入 1，表示停用。建议单独测试文章菜单和正文变化，未确认会替换正文字体。",
+      "desc": "开启写入 1，表示停用。建议单独测试文章菜单和正文变化，未确认会替换正文字体。\n\n仅供查阅 · iPad 停用新版网页字体方案（整数含义待核）\nclicfg_webview_ipad_disable_fontfix\n此开关不会写入上述参考键。",
       "keys": [
         {
           "key": "clicfg_ban_biz_mp_page_show_new_font",
@@ -388,7 +415,7 @@
       "id": "clicfg_biz_mp_page_use_global_font",
       "title": "公众号文章全局字体设置按钮",
       "category": "wx81_fonts",
-      "desc": "影响文章页是否显示新版字体设置入口。未确认可让普通网页跟随系统字体。",
+      "desc": "影响文章页是否显示新版字体设置入口。未确认可让普通网页跟随系统字体。\n\n仅供查阅 · 微信通用字体路径（路径字符串格式待核）\nclicfg_ios_wxcommfont_paths\n此开关不会写入上述参考键。",
       "keys": [
         {
           "key": "clicfg_biz_mp_page_use_global_font",
@@ -400,7 +427,7 @@
       "id": "clicfg_finder_content_column_title_use_special_font",
       "title": "视频号专栏标题使用特殊字体",
       "category": "wx81_fonts",
-      "desc": "适用于视频号内容专栏的标题，实际效果待验证。",
+      "desc": "适用于视频号内容专栏的标题，实际效果待验证。\n\n仅供查阅 · 长视频混排卡片描述字号（字号单位及范围待核）\nclicfg_lv_mixed_feed_card_desc_font_size\n此开关不会写入上述参考键。",
       "keys": [
         {
           "key": "clicfg_finder_content_column_title_use_special_font",
@@ -424,10 +451,58 @@
       "id": "clicfg_skyline_use_coretext",
       "title": "小程序使用系统文字排版",
       "category": "wx81_fonts",
-      "desc": "仅涉及使用 Skyline 的小程序。通过 Core Text 排版，未确认会改变字体。",
+      "desc": "仅涉及使用 Skyline 的小程序。通过 Core Text 排版，未确认会改变字体。\n\n仅供查阅 · 苹方字体快速排版（只确认名称）\nclicfg_mmtext_enable_fast_pingfang_v6\n此开关不会写入上述参考键。",
       "keys": [
         {
           "key": "clicfg_skyline_use_coretext",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_flutter_enable_ios_gpu_glyph_atlas_purge_on_destroy",
+      "title": "Flutter 页面销毁时清理字形缓存",
+      "category": "wx81_fonts",
+      "desc": "清理 GPU 中缓存的字形，影响缓存管理，不负责切换字体。\n\n仅供查阅 · Flutter 字体预热（只确认名称）\nclicfg_flutter_font_warm_up\n此开关不会写入上述参考键。",
+      "keys": [
+        {
+          "key": "clicfg_flutter_enable_ios_gpu_glyph_atlas_purge_on_destroy",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_miaojian_is_fancy_text_optimize_enabled",
+      "title": "秒剪花字新版界面",
+      "category": "wx81_fonts",
+      "desc": "用于视频号秒剪的花字编辑，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_miaojian_is_fancy_text_optimize_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_miaojian_is_fancy_text_recently_used_enabled",
+      "title": "秒剪最近使用的花字",
+      "category": "wx81_fonts",
+      "desc": "在花字选择器中查看最近使用的样式，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_miaojian_is_fancy_text_recently_used_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_miaojian_is_fancy_text_renaming_enabled",
+      "title": "秒剪花字重命名",
+      "category": "wx81_fonts",
+      "desc": "用于修改秒剪花字名称，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_miaojian_is_fancy_text_renaming_enabled",
           "value": "1"
         }
       ]
