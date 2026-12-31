@@ -13,11 +13,11 @@
 | [Awe](https://github.com/huami1314/Awe) | 自有 | [ipa · 已收录 1.1.2](https://github.com/huami1314/Awe/releases) |
 | [BattLab](https://github.com/huami1314/BattLab) | 自有 | [ipa · 已收录 0.1.2](https://github.com/huami1314/BattLab/releases) |
 | [DarkSpeed](https://github.com/huami1314/DarkSpeed) | 自有 | [ipa · 已收录 1.0](https://github.com/huami1314/DarkSpeed/releases) |
-| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.4.9](https://github.com/huami1314/Facet/releases) |
+| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.4.12](https://github.com/huami1314/Facet/releases) |
 | [GestaltX](https://github.com/huami1314/GestaltX) | 自有 | [ipa · 已收录 1.2.4](https://github.com/huami1314/GestaltX/releases) |
 | [mloc](https://github.com/huami1314/mloc) | 自有 | [ipa · 已收录 1.4](https://github.com/huami1314/mloc/releases) |
 | [orca-ios](https://github.com/huami1314/orca-ios) | 自有 | [ipa · 已收录 0.2.1](https://github.com/huami1314/orca-ios/releases) |
-| [WCLab](https://github.com/huami1314/WCLab) | 自有 | [ipa / tipa · 已收录 2.0.5](https://github.com/huami1314/WCLab/releases) |
+| [WCLab](https://github.com/huami1314/WCLab) | 自有 | [ipa / tipa · 已收录 2.0.6](https://github.com/huami1314/WCLab/releases) |
 | [ActionGesture](https://github.com/huami1314/ActionGesture) | 自有 | [deb](https://github.com/huami1314/ActionGesture/releases) |
 | [DYEnablePanelModernStyle](https://github.com/huami1314/DYEnablePanelModernStyle) | 自有 | [deb](https://github.com/huami1314/DYEnablePanelModernStyle/releases) |
 | [DYYY](https://github.com/huami1314/DYYY) | 自有 | [deb](https://github.com/huami1314/DYYY/releases) |
