@@ -1,4 +1,4 @@
-# huami1314 的 107 个公开仓库
+# huami1314 的 108 个公开仓库
 
 共 8 个应用进入非官方 IPA 源。点击最右列可查看原发布页和插件附件。
 
@@ -13,7 +13,7 @@
 | [Awe](https://github.com/huami1314/Awe) | 自有 | [ipa · 已收录 1.1.2](https://github.com/huami1314/Awe/releases) |
 | [BattLab](https://github.com/huami1314/BattLab) | 自有 | [ipa · 已收录 0.1.2](https://github.com/huami1314/BattLab/releases) |
 | [DarkSpeed](https://github.com/huami1314/DarkSpeed) | 自有 | [ipa · 已收录 1.0](https://github.com/huami1314/DarkSpeed/releases) |
-| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.4.6](https://github.com/huami1314/Facet/releases) |
+| [Facet](https://github.com/huami1314/Facet) | 自有 | [ipa / tipa · 已收录 0.4.9](https://github.com/huami1314/Facet/releases) |
 | [GestaltX](https://github.com/huami1314/GestaltX) | 自有 | [ipa · 已收录 1.2.4](https://github.com/huami1314/GestaltX/releases) |
 | [mloc](https://github.com/huami1314/mloc) | 自有 | [ipa · 已收录 1.4](https://github.com/huami1314/mloc/releases) |
 | [orca-ios](https://github.com/huami1314/orca-ios) | 自有 | [ipa · 已收录 0.2.1](https://github.com/huami1314/orca-ios/releases) |
@@ -78,6 +78,7 @@
 | [OhMyInsets](https://github.com/huami1314/OhMyInsets) | Fork | 未找到正式发布 |
 | [open-xiaoai](https://github.com/huami1314/open-xiaoai) | Fork | 未找到正式发布 |
 | [orca](https://github.com/huami1314/orca) | Fork | 未找到正式发布 |
+| [orca-weixin](https://github.com/huami1314/orca-weixin) | Fork | 未找到正式发布 |
 | [PowerSettings](https://github.com/huami1314/PowerSettings) | Fork | 未找到正式发布 |
 | [rea](https://github.com/huami1314/rea) | Fork | 未找到正式发布 |
 | [RecordPause](https://github.com/huami1314/RecordPause) | Fork | 未找到正式发布 |

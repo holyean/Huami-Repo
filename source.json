@@ -83,21 +83,21 @@
       "developerName": "huami1314",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
-      "version": "0.4.6",
-      "versionDate": "2026-12-30T15:48:10Z",
-      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: option to remove the Dock background.\n- Home Screen & Dock changes are remembered and re-applied automatically after the Home Screen refreshes or the device restarts.\n\n### Changed\n\n- Reorganized the Home Screen & Dock page: each tweak is a single switch with its settings shown inline.\n- Facet keeps working when you switch to another app and come back, instead of starting over.\n- Completed the English localization.\n\n### Fixed\n\n- Fixed Home Screen icons bunching up, overlapping or misaligning after changing the number of columns or rows.\n- Fixed changing the Dock column count disturbing the Home Screen icon layout.\n- Fixed Chinese full-width punctuation leaving an extra empty space after applying a font.\n- Fixed symbols the font actually contains (math signs, enclosed numbers, misc marks, Greek, …) showing blank after applying a Chinese/Korean font — the replacement now carries the font's full coverage.\n- Fixed brackets/parentheses overlapping into the next character.\n- Lock Screen clock font: fixed digits built from shared shapes rendering wrong, and kept tall digits within the clock's height.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-      "size": 4238354,
+      "version": "0.4.9",
+      "versionDate": "2026-12-31T03:08:20Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "size": 4244297,
       "versions": [
         {
-          "version": "0.4.6",
-          "date": "2026-12-30T15:48:10Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "size": 4238354,
-          "sha256": "bb1f15d12b57d6da326847e17ba10e2d650beeaa438c3cdafaa648110d327afe",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: option to remove the Dock background.\n- Home Screen & Dock changes are remembered and re-applied automatically after the Home Screen refreshes or the device restarts.\n\n### Changed\n\n- Reorganized the Home Screen & Dock page: each tweak is a single switch with its settings shown inline.\n- Facet keeps working when you switch to another app and come back, instead of starting over.\n- Completed the English localization.\n\n### Fixed\n\n- Fixed Home Screen icons bunching up, overlapping or misaligning after changing the number of columns or rows.\n- Fixed changing the Dock column count disturbing the Home Screen icon layout.\n- Fixed Chinese full-width punctuation leaving an extra empty space after applying a font.\n- Fixed symbols the font actually contains (math signs, enclosed numbers, misc marks, Greek, …) showing blank after applying a Chinese/Korean font — the replacement now carries the font's full coverage.\n- Fixed brackets/parentheses overlapping into the next character.\n- Lock Screen clock font: fixed digits built from shared shapes rendering wrong, and kept tall digits within the clock's height.",
+          "version": "0.4.9",
+          "date": "2026-12-31T03:08:20Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "size": 4244297,
+          "sha256": "21efd5f5faff677c9e3d1ba31b1dda2123b5348b7e2d891ce482cde9b1b77dcd",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。",
           "minOSVersion": "16.0",
-          "buildVersion": "7"
+          "buildVersion": "10"
         }
       ]
     },
